@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bags & Stars — Design Autoral</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER — Navegação Mística ========== -->
+  <header id="site-header">
+    <div class="header-inner">
+      <h1 class="logo">
+        <span class="logo-star">✦</span> Bags &amp; Stars <span class="logo-star">✦</span>
+      </h1>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#shop">Loja</a></li>
+          <li><a href="#about">Nossa Magia</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="cart-btn" id="cart-btn" aria-label="Ver carrinho">
+        <span class="cart-icon">✦</span>
+        <span id="cart-label">Carrinho (0)</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO — Vitrine de Impacto ========== -->
+  <section id="hero" aria-label="Vitrine principal">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-ornament" aria-hidden="true">✦ ✦ ✦</div>
+      <h2 class="hero-title">Libere o poder das estrelas no seu guarda-roupa</h2>
+      <p class="hero-subtitle">
+        Bolsas de design autoral que fundem a sofisticação do Art Nouveau
+        com a magia das Garotas Mágicas.
+      </p>
+      <a href="#shop" class="btn btn-primary">Explorar Coleção</a>
+      <div class="hero-ornament" aria-hidden="true">✦ ✦ ✦</div>
+    </div>
+  </section>
+
+  <!-- ========== SHOP — Catálogo Comercial ========== -->
+  <section id="shop" aria-label="Catálogo de produtos">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="ornament-line" aria-hidden="true"></span>
+        <h2 class="section-title">Nossa Coleção</h2>
+        <span class="ornament-line" aria-hidden="true"></span>
+      </div>
+
+      <!-- Barra de Filtros -->
+      <div class="filter-bar" role="group" aria-label="Filtrar por coleção">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="sakura-bloom">Sakura Bloom</button>
+        <button class="filter-btn" data-filter="clow-cards">Clow Cards</button>
+      </div>
+
+      <!-- Grid de Produtos -->
+      <div class="product-grid" id="product-grid">
+
+        <!-- Produto 1: Bolsa Strawberry Dream -->
+        <article class="product-card" data-category="sakura-bloom">
+          <div class="product-badge">Sakura Bloom</div>
+          <div class="product-image-wrap">
+            <div class="product-image product-image--strawberry" aria-label="Bolsa Strawberry Dream">
+              <span class="product-icon" aria-hidden="true">🍓</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Bolsa Strawberry Dream</h3>
+            <p class="product-description">
+              Confeccionada em veludo bordô com aplicação de renda guipure artesanal
+              e fecho magnético em formato de morango banhado a ouro.
+            </p>
+            <div class="product-footer">
+              <span class="product-price">R$ 420,00</span>
+              <button class="btn btn-primary btn-add-cart" data-product="Bolsa Strawberry Dream">
+                Adicionar ao Carrinho
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 2: Bolsa Queen of Hearts -->
+        <article class="product-card" data-category="clow-cards">
+          <div class="product-badge product-badge--clow">Clow Cards</div>
+          <div class="product-image-wrap">
+            <div class="product-image product-image--queen" aria-label="Bolsa Queen of Hearts">
+              <span class="product-icon" aria-hidden="true">♥</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Bolsa Queen of Hearts</h3>
+            <p class="product-description">
+              Satchel estruturada com padrão clássico de losangos e corações em relevo,
+              finalizada com um laço monumental no topo.
+            </p>
+            <div class="product-footer">
+              <span class="product-price">R$ 480,00</span>
+              <button class="btn btn-primary btn-add-cart" data-product="Bolsa Queen of Hearts">
+                Adicionar ao Carrinho
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 3: Bolsa Celestial Ruffle -->
+        <article class="product-card" data-category="sakura-bloom">
+          <div class="product-badge">Sakura Bloom</div>
+          <div class="product-image-wrap">
+            <div class="product-image product-image--celestial" aria-label="Bolsa Celestial Ruffle">
+              <span class="product-icon" aria-hidden="true">🌸</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Bolsa Celestial Ruffle</h3>
+            <p class="product-description">
+              Bolsa estilo tote em couro ecológico rosa pastel, com babados em cascata
+              que simulam asas e detalhes em pérolas aplicadas à mão.
+            </p>
+            <div class="product-footer">
+              <span class="product-price">R$ 450,00</span>
+              <button class="btn btn-primary btn-add-cart" data-product="Bolsa Celestial Ruffle">
+                Adicionar ao Carrinho
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /.product-grid -->
+    </div><!-- /.section-inner -->
+  </section>
+
+  <!-- ========== ABOUT — O Manifesto ========== -->
+  <section id="about" aria-label="Nossa história e manifesto">
+    <div class="section-inner about-inner">
+      <div class="section-header">
+        <span class="ornament-line" aria-hidden="true"></span>
+        <h2 class="section-title">Nossa Magia</h2>
+        <span class="ornament-line" aria-hidden="true"></span>
+      </div>
+      <div class="about-content">
+        <div class="about-ornament" aria-hidden="true">✦</div>
+        <p class="about-text">
+          A <strong>Bags &amp; Stars</strong> nasceu da interseção entre dois universos que parecem distantes,
+          mas que compartilham a mesma alma: a beleza orgânica e etérea do <em>Art Nouveau</em> e a
+          nostalgia encantada de <em>Sakura Card Captors</em>.
+        </p>
+        <p class="about-text">
+          Nas mãos de Alphonse Mucha, as linhas se curvam como galhos em flor, as figuras femininas
+          emergem de molduras vivas e cada detalhe carrega um simbolismo profundo. Em Sakura, a magia
+          não é apenas poder — é afeto, coragem e a crença de que o mundo pode ser transformado por
+          quem acredita no extraordinário.
+        </p>
+        <p class="about-text">
+          Cada bolsa é uma obra de design autoral: pensada, desenhada e produzida com a intenção de
+          ser mais do que um acessório. É um amuleto. Uma declaração de identidade. Uma peça que
+          carrega a sua história enquanto conta a nossa.
+        </p>
+        <div class="about-ornament" aria-hidden="true">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT — Atendimento / Encomendas ========== -->
+  <section id="contact" aria-label="Contato e encomendas">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="ornament-line" aria-hidden="true"></span>
+        <h2 class="section-title">Contato &amp; Encomendas</h2>
+        <span class="ornament-line" aria-hidden="true"></span>
+      </div>
+      <div class="contact-wrapper">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Nome</label>
+            <input type="text" id="contact-name" name="name" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-email">E-mail</label>
+            <input type="email" id="contact-email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Mensagem</label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Descreva sua encomenda ou dúvida..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+        </form>
+        <div class="contact-divider" aria-hidden="true">
+          <span>ou</span>
+        </div>
+        <div class="contact-whatsapp">
+          <p class="whatsapp-text">Prefere falar diretamente? Entre em contato pelo WhatsApp:</p>
+          <a
+            href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20site%20Bags%20%26%20Stars%20e%20gostaria%20de%20fazer%20uma%20encomenda."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp"
+          >
+            💬 Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="site-footer">
+    <div class="footer-inner">
+      <p class="footer-logo">✦ Bags &amp; Stars ✦</p>
+      <p class="footer-copy">© 2026 Bags &amp; Stars. Feito com magia e design autoral.</p>
+      <nav aria-label="Links do rodapé">
+        <ul class="footer-nav">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#shop">Loja</a></li>
+          <li><a href="#about">Nossa Magia</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Botão Voltar ao Topo -->
+  <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+    ✦
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
